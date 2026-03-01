@@ -19,8 +19,8 @@ A powerful multi-agent AI document summarization app built with **LangGraph**, *
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/Choezin/text-summarization-ai.git
+cd text-summarization-ai
 ```
 
 ### 2. Create a virtual environment
